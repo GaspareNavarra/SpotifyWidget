@@ -1,0 +1,6 @@
+# Client ID personale, creato al primo collegamento dell'account
+spotify-app.json
+# Dati locali
+auth.dat
+settings.json
+*.log
